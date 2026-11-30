@@ -5,6 +5,8 @@
 *.key
 *.p12
 *.pfx
+*.jks
+*.jceks
 id_rsa*
 id_ed25519*
 *.secret
@@ -16,3 +18,7 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# Gradle
+.gradle/
+build/
